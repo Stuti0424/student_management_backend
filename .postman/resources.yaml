@@ -1,0 +1,15 @@
+# Use this workspace to collaborate
+workspace:
+  id: a9d2331e-d42d-49b7-8755-83e9175dbc09
+
+localResources:
+  specs:
+    - ../myenv/Lib/site-packages/google/api/annotations.proto
+    - ../myenv/Lib/site-packages/google/cloud/common_resources.proto
+    - ../myenv/Lib/site-packages/google/cloud/location/locations.proto
+    - ../myenv/Lib/site-packages/google/gapic/metadata/gapic_metadata.proto
+    - ../myenv/Lib/site-packages/google/logging/type/http_request.proto
+    - ../myenv/Lib/site-packages/google/longrunning/operations_proto.proto
+    - ../myenv/Lib/site-packages/google/rpc/code.proto
+    - ../myenv/Lib/site-packages/google/rpc/context/attribute_context.proto
+    - ../myenv/Lib/site-packages/google/type/calendar_period.proto
